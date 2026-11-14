@@ -110,12 +110,26 @@ next action.
 | Operational Impact | What does it do to auditability and assurance posture? |
 | Actionability | Is there an owner, a lever and a forum? |
 
-Tiers are **derived** from the scores, not assigned:
+Tiers are **derived** from the scores, not assigned. Governance Relevance is
+the primary axis, and what decides the tier beneath it depends on where
+relevance sits:
 
-- **Tier 0 — no issue.** An authorising instrument accounts for the observation.
-- **Tier 1 — priority.** Governance Relevance high *and* Actionability moderate or above.
-- **Tier 2 — contextual / supporting.** Relevant and evidenced, but no immediate lever.
-- **Tier 3 — monitor.** Evidence or chronology too thin to act on; revisit on trigger.
+- **Relevance low** — Tier 3, however strong the evidence.
+- **Relevance moderate** — the evidentiary floor decides. Thin evidence or thin
+  chronology holds the issue at Tier 3; past the floor it is Tier 2.
+- **Relevance high** — Actionability decides. Tier 1 with a lever, Tier 2
+  without. The evidentiary floor does not apply.
+
+| Tier | What it means | When it is reached |
+|---|---|---|
+| **Tier 0 — no issue** | Explained away | An authorising instrument accounts for the observation. Tested first, so a properly accounted-for observation can never be escalated by strong scores |
+| **Tier 1 — priority** | Act now | Governance Relevance **high** and Actionability **moderate or above** |
+| **Tier 2 — contextual / supporting** | Record as context | Relevance **high** with no lever to pull; or relevance **moderate** and past the evidentiary floor |
+| **Tier 3 — monitor** | Hold and revisit on trigger | Relevance **low**, however strong the evidence; or relevance **moderate** with evidence or chronology too thin to act on |
+
+Compound scores (`Low–Moderate`, `Moderate–High`) resolve **down** to their
+lower anchor for tier derivation: a straddling score never promotes an issue
+on its own.
 
 ### The design choice that matters
 
@@ -125,9 +139,30 @@ documented. This is deliberate: it is what stops a triage engine from ranking
 grievance above remedy. It also lets the engine return a finding most tools
 cannot express — *fully documented, entirely inert* (Example C).
 
+**Where the evidentiary floor lifts.** Thin evidence holds an issue at Tier 3
+only while relevance is below high. At high relevance the issue proceeds on its
+relevance, and the evidentiary weakness is recorded against it rather than
+suppressing it: something that matters and cannot yet be proved is a thing to
+pursue, not a thing to shelve. An instrument that files away whatever it cannot
+yet document will file away exactly the issues worth finding. Actionability is
+then what stands between relevance and Tier 1 — the test moves from *can this
+be proved* to *can anything be done*.
+
+This gives the engine something to score beyond discrete observations:
+**coverage**. An obligation with a gate criterion but no evidence type is a
+finding of the same shape as Example C — documented and inert.
+
 Equally deliberate: the engine can return **no finding at all**. Example D is an
 absence of records that a retention schedule authorises, and it scores Tier 0. A
 tool that always finds something is not a diagnostic instrument.
+
+**Operational Impact is recorded, not derived from.** The tier derives from four
+of the five dimensions. Operational Impact is scored, reported and compared
+between issues; it does not move the tier. Varying it alone across every
+combination of the other four never changes the outcome. Whether it ought to
+bear on the tier is open, and recorded as a limitation in the development
+architecture. Answering it would change the published worked examples, so it is
+not answered here.
 
 ## The obligation register
 
