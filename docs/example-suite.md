@@ -31,8 +31,10 @@ are not the same evidentiary object, and the engine should not score them alike.
 > be done by one person. They may change before v1.0, and disagreement about
 > where a boundary falls is the most useful feedback this project can receive.
 
-Each dimension returns Low / Moderate / High. Compound values (Moderate–High)
-are permitted where the rubric genuinely straddles.
+Each dimension returns Low / Moderate / High. Compound values (`Low–Moderate`, 
+`Moderate–High`) are permitted where the rubric genuinely straddles. They resolve 
+**down** to their lower anchor when the tier is derived, so a straddling score 
+never promotes an issue on its own.
 
 | Dimension | Low | Moderate | High |
 |---|---|---|---|
@@ -42,16 +44,33 @@ are permitted where the rubric genuinely straddles.
 | **Operational Impact** | No effect on assurance posture | Affects confidence in one domain | Affects auditability or assurance maturity broadly |
 | **Actionability** | No owner, no lever, no forum | Reviewable, remedy unclear | Clear owner, clear next step, defined forum |
 
+Operational Impact is recorded and reported but does not bear on the derived
+tier. Score it as carefully as the others regardless: the figure is compared
+between issues, and scoring it loosely would make those comparisons worthless
+while leaving every tier unchanged — which is the harder failure to notice.
+
 ## 3. Tier rules
 
-- **Tier 0 — No issue.** The observation is accounted for by an authorised process.
-- **Tier 1 — Priority.** Governance Relevance High *and* Actionability Moderate or above.
-- **Tier 2 — Contextual / supporting.** Relevant and evidenced, but no immediate lever.
-- **Tier 3 — Monitor.** Evidence or chronology too thin to act on; revisit on trigger.
+Governance Relevance is the primary axis. What decides the tier beneath it
+depends on where relevance sits.
 
-Note the asymmetry: strong evidence alone never produces Tier 1. An issue that cannot
-be acted on is not a priority, however well documented. This is deliberate — it keeps
-the engine from ranking grievance above remedy.
+- **Tier 0 — No issue.** The observation is accounted for by an authorised
+  process. Tested first, before any score is read.
+- **Tier 1 — Priority.** Governance Relevance High and Actionability Moderate or
+  above.
+- **Tier 2 — Contextual / supporting.** Relevance High with no lever; or
+  Relevance Moderate, past the evidentiary floor.
+- **Tier 3 — Monitor.** Relevance Low, however strong the evidence; or Relevance
+  Moderate with evidence or chronology too thin to act on. Revisit on trigger.
+
+Two asymmetries, both deliberate. Strong evidence alone never produces Tier 1:
+an issue that cannot be acted on is not a priority, however well documented, and
+this keeps the engine from ranking grievance above remedy. And the evidentiary
+floor does not apply at High relevance — an issue that matters and cannot yet be
+proved is carried forward with its weakness recorded, not shelved.
+
+Compound scores resolve **down** to their lower anchor: `Moderate–High` ranks
+with Moderate, `Low–Moderate` with Low.
 
 ---
 
