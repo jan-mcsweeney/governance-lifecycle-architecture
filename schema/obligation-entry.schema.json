@@ -448,6 +448,28 @@
           "description": "The instrument or event that resolved it, with a citation."
         }
       }
+    },
+    "related_to": {
+      "type": "array",
+      "description": "Symmetric relations to other entries: provisions connected by a shared fact rather than by dependency, such as amendment by the same instrument. Unlike depends_on, which is directional, a related_to must be mirrored on the entry it names.",
+      "items": {
+        "type": "object",
+        "required": [
+          "entry_id",
+          "nature"
+        ],
+        "properties": {
+          "entry_id": {
+            "type": "string"
+          },
+          "nature": {
+            "type": "string"
+          },
+          "note": {
+            "type": "string"
+          }
+        }
+      }
     }
   }
 }
