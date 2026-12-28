@@ -32,48 +32,69 @@
     ],
     "controls": [
       {
-        "control": "Designation of the notifying authority and the market surveillance authority by national legal instrument, naming each body and its tasks."
+        "control": "Designation of the notifying authority and the market surveillance authority by national legal instrument, naming each body and its tasks.",
+        "type": "design"
       },
       {
-        "control": "Designation of one market surveillance authority as single point of contact, and notification of its identity to the Commission."
+        "control": "Designation of one market surveillance authority as single point of contact, and notification of its identity to the Commission.",
+        "type": "design"
       },
       {
-        "control": "Communication to the Commission of the identity and tasks of each designated authority, and of any subsequent change."
+        "control": "Communication to the Commission of the identity and tasks of each designated authority, and of any subsequent change.",
+        "type": "procedural"
       },
       {
-        "control": "Publication by electronic means of how the authorities and the single point of contact can be reached."
+        "control": "Publication by electronic means of how the authorities and the single point of contact can be reached.",
+        "type": "procedural"
       },
       {
-        "control": "Budget allocation and staffing establishment sufficient to maintain permanently available personnel across AI technologies, data computing, data protection, cybersecurity, fundamental rights, and health and safety risks."
+        "control": "Budget allocation and staffing establishment sufficient to maintain permanently available personnel across AI technologies, data computing, data protection, cybersecurity, fundamental rights, and health and safety risks.",
+        "type": "procedural"
       },
       {
-        "control": "Annual assessment and update of the competence and resource requirements of each designated authority."
+        "control": "Annual assessment and update of the competence and resource requirements of each designated authority.",
+        "type": "procedural"
       },
       {
-        "control": "Structural separation of each designated authority from the bodies whose AI systems it supervises, sufficient to sustain independent and impartial exercise of its powers."
+        "control": "Structural separation of each designated authority from the bodies whose AI systems it supervises, sufficient to sustain independent and impartial exercise of its powers.",
+        "type": "design"
       }
     ],
     "evidence_types": [
       {
-        "evidence": "The national legal instrument designating each authority, with its publication reference in the official gazette."
+        "record": "The national legal instrument designating each authority, with its publication reference in the official gazette.",
+        "generated_at": "design",
+        "retention": "life of designation"
       },
       {
-        "evidence": "The Commission's published list of single points of contact, showing this Member State's entry."
+        "record": "The Commission's published list of single points of contact, showing this Member State's entry.",
+        "generated_at": "periodic",
+        "retention": "maintained by the Commission"
       },
       {
-        "evidence": "The notification to the Commission of each authority's identity and tasks, and of any subsequent change, with its date."
+        "record": "The notification to the Commission of each authority's identity and tasks, and of any subsequent change, with its date.",
+        "generated_at": "execution",
+        "retention": "life of designation"
       },
       {
-        "evidence": "The published electronic contact route for each authority and for the single point of contact."
+        "record": "The published electronic contact route for each authority and for the single point of contact.",
+        "generated_at": "design",
+        "retention": "life of designation"
       },
       {
-        "evidence": "The biennial report to the Commission on the financial and human resources of each designated authority, due 2 August 2025 and every two years thereafter."
+        "record": "The biennial report to the Commission on the financial and human resources of each designated authority, due 2 August 2025 and every two years thereafter.",
+        "generated_at": "periodic",
+        "retention": "two reporting cycles minimum"
       },
       {
-        "evidence": "The most recent annual competence and resource assessment, with its date."
+        "record": "The most recent annual competence and resource assessment, with its date.",
+        "generated_at": "periodic",
+        "retention": "rolling, minimum one assessment cycle"
       },
       {
-        "evidence": "The establishing instrument and reporting lines of each authority, showing separation from the bodies whose systems it supervises."
+        "record": "The establishing instrument and reporting lines of each authority, showing separation from the bodies whose systems it supervises.",
+        "generated_at": "design",
+        "retention": "life of authority"
       }
     ],
     "assurance_activities": [
@@ -82,13 +103,13 @@
       "Review by the Member State's supreme audit institution of the governance and resourcing of national AI implementation; the only activity in this set that examines the authority rather than receiving its own account. Not mandated by Article 70."
     ]
   },
+  "review_date": "2027-08-02",
+  "notes": "Article 70 is split across bearers in this register on the convention applied to Article 50: paragraphs (1) to (3) bind the Member State and are recorded here; paragraph (4), on cybersecurity of the authorities, and paragraph (8), on guidance to SMEs and small mid-caps, bind the designated authorities; paragraph (9) designates the European Data Protection Supervisor for Union institutions. Those are not yet entered. The fifth gate criterion is the only CONDITIONAL GO in this entry, and it is also the only criterion that cannot be answered from the entry's own contents: adequacy of resources is a fact about the bearer, and the register records the duty to hold them without recording whether any bearer does. Article 70(3) is therefore the unusual case where capacity to comply is itself the obligation, with an annual assessment and a biennial report attached, and the limitation survives it. The assurance activities state what each confirms, because two of the three are the Commission receiving an account the Member State produced; they evidence that something was submitted, not that the thing submitted is so. review_date is set to the next biennial reporting date.",
   "related_to": [
     {
       "entry_id": "eu-ai-act-50-2",
       "nature": "amended by the same instrument",
       "note": "Both provisions were amended by Regulation (EU) 2026/1744 of 8 July 2026 (Digital Omnibus on AI): Article 50(2) in the application date for systems placed on the market before 2 August 2026, and Article 70(8) in extending national authorities' guidance expressly to small mid-cap companies. The relation is symmetric, so it is recorded here rather than in depends_on, which is directional: neither provision is gated by the other. The relation cannot be expressed through the instrument itself, because instruments are strings in this schema rather than entries, and an amending regulation imposes no duty to decompose."
     }
-  ],
-  "review_date": "2027-08-02",
-  "notes": "Article 70 is split across bearers in this register on the convention applied to Article 50: paragraphs (1) to (3) bind the Member State and are recorded here; paragraph (4), on cybersecurity of the authorities, and paragraph (8), on guidance to SMEs and small mid-caps, bind the designated authorities; paragraph (9) designates the European Data Protection Supervisor for Union institutions. Those are not yet entered. The fifth gate criterion is the only CONDITIONAL GO in this entry, and it is also the only criterion that cannot be answered from the entry's own contents: adequacy of resources is a fact about the bearer, and the register records the duty to hold them without recording whether any bearer does. Article 70(3) is therefore the unusual case where capacity to comply is itself the obligation, with an annual assessment and a biennial report attached, and the limitation survives it. The assurance activities state what each confirms, because two of the three are the Commission receiving an account the Member State produced; they evidence that something was submitted, not that the thing submitted is so. review_date is set to the next biennial reporting date."
+  ]
 }
