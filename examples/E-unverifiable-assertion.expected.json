@@ -2,10 +2,10 @@
   "id": "E",
   "evidence_strength": "Low–Moderate",
   "chronology_clarity": "Moderate",
-  "governance_relevance": "Moderate",
+  "governance_relevance": "High",
   "operational_impact": "Moderate",
   "actionability": "Moderate",
-  "priority_tier": "Tier 3 — monitor",
-  "next_action": "Request identification of the system of record; re-score on response.",
-  "rationale": "Evidence too thin to act on. Absence of verification is not proof of failure."
+  "priority_tier": "Tier 1 — priority",
+  "next_action": "Obtain the driver roster for the reporting period and the per-driver attendance and assessment records; where these cannot be produced, treat the completion figure as unsubstantiated and refer to the officer accountable for the primary duty.",
+  "rationale": "Fatigue management is a safety-critical control under a primary duty, so relevance is high and the evidentiary floor does not apply. The evidence is thin, and is recorded against the finding rather than suppressing it."
 }
