@@ -6,7 +6,7 @@
   "bearer": "provider",
   "applies_from": "2026-08-02",
   "status": "transitional",
-  "summary": "Providers of systems generating synthetic audio, image, video or text must ensure the outputs are marked in a machine-readable form and detectable as artificially generated or manipulated, using technical means that are effective, interoperable and robust so far as technically feasible.",
+  "summary": "Providers of systems generating synthetic audio, image, video or text content must ensure the outputs are marked in a machine-readable form and detectable as artificially generated or manipulated, using technical means that are effective, interoperable, robust and reliable as far as is technically feasible, taking into account the specificities and limitations of various types of content, the costs of implementation and the generally acknowledged state of the art as reflected in relevant technical standards.",
   "decomposition": {
     "gate_criteria": [
       {
