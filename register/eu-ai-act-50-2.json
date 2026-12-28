@@ -77,5 +77,99 @@
     "expected_by": "2026-08-02",
     "resolved": true,
     "resolved_by": "Regulation (EU) 2026/1744 of 8 July 2026, in force 27 July 2026 (ELI: https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng)"
-  }
+  },
+  {
+  "id": "eu-ai-act-70-1-3",
+  "instrument": "Regulation (EU) 2024/1689 (Artificial Intelligence Act)",
+  "provision": "Article 70(1)–(3)",
+  "jurisdiction": "European Union; binds each Member State",
+  "bearer": "Member State",
+  "applies_from": "2025-08-02",
+  "status": "in force",
+  "summary": "Each Member State must establish or designate at least one notifying authority and at least one market surveillance authority, which exercise their powers independently, impartially and without bias; designate one market surveillance authority as the single point of contact and notify the Commission of its identity; communicate to the Commission the identity and tasks of each authority and any later changes; publish by electronic means how those authorities can be reached; and ensure they hold adequate technical, financial and human resources and infrastructure, with permanently available personnel whose expertise covers AI technologies, data computing, data protection, cybersecurity, fundamental rights, and health and safety risks.",
+  "decomposition": {
+    "gate_criteria": [
+      {
+        "criterion": "Has at least one notifying authority and at least one market surveillance authority been established or designated in national law?",
+        "failure_outcome": "NO-GO"
+      },
+      {
+        "criterion": "Has a market surveillance authority been designated as the single point of contact, and has the Commission been notified of its identity?",
+        "failure_outcome": "NO-GO"
+      },
+      {
+        "criterion": "Are the designated authorities structurally able to exercise their powers independently, impartially and without bias, including where the State is itself a deployer of AI systems they supervise?",
+        "failure_outcome": "NO-GO"
+      },
+      {
+        "criterion": "Is information on how the authorities and the single point of contact can be reached published by electronic means?",
+        "failure_outcome": "NO-GO"
+      },
+      {
+        "criterion": "Do the authorities hold adequate technical, financial and human resources and infrastructure, with permanently available personnel whose expertise covers AI technologies, data computing, data protection, cybersecurity, fundamental rights, and health and safety risks?",
+        "failure_outcome": "CONDITIONAL GO"
+      }
+    ],
+    "controls": [
+      {
+        "control": "Designation of the notifying authority and the market surveillance authority by national legal instrument, naming each body and its tasks."
+      },
+      {
+        "control": "Designation of one market surveillance authority as single point of contact, and notification of its identity to the Commission."
+      },
+      {
+        "control": "Communication to the Commission of the identity and tasks of each designated authority, and of any subsequent change."
+      },
+      {
+        "control": "Publication by electronic means of how the authorities and the single point of contact can be reached."
+      },
+      {
+        "control": "Budget allocation and staffing establishment sufficient to maintain permanently available personnel across AI technologies, data computing, data protection, cybersecurity, fundamental rights, and health and safety risks."
+      },
+      {
+        "control": "Annual assessment and update of the competence and resource requirements of each designated authority."
+      },
+      {
+        "control": "Structural separation of each designated authority from the bodies whose AI systems it supervises, sufficient to sustain independent and impartial exercise of its powers."
+      }
+    ],
+    "evidence_types": [
+      {
+        "evidence": "The national legal instrument designating each authority, with its publication reference in the official gazette."
+      },
+      {
+        "evidence": "The Commission's published list of single points of contact, showing this Member State's entry."
+      },
+      {
+        "evidence": "The notification to the Commission of each authority's identity and tasks, and of any subsequent change, with its date."
+      },
+      {
+        "evidence": "The published electronic contact route for each authority and for the single point of contact."
+      },
+      {
+        "evidence": "The biennial report to the Commission on the financial and human resources of each designated authority, due 2 August 2025 and every two years thereafter."
+      },
+      {
+        "evidence": "The most recent annual competence and resource assessment, with its date."
+      },
+      {
+        "evidence": "The establishing instrument and reporting lines of each authority, showing separation from the bodies whose systems it supervises."
+      }
+    ],
+    "assurance_activities": [
+      "Commission receipt of the notification of each authority's identity and tasks, and publication of this Member State's single point of contact on the Commission's public list; confirms that designation was notified, not that the designated authority is operative.",
+      "Commission receipt of the biennial report on the financial and human resources of each designated authority, and transmission of that information to the AI Board; confirms that figures were submitted, not that the resources are adequate.",
+      "Review by the Member State's supreme audit institution of the governance and resourcing of national AI implementation; the only activity in this set that examines the authority rather than receiving its own account. Not mandated by Article 70."
+    ]
+  },
+  "related_to": [
+    {
+      "entry_id": "eu-ai-act-50-2",
+      "nature": "amended by the same instrument",
+      "note": "Both provisions were amended by Regulation (EU) 2026/1744 of 8 July 2026 (Digital Omnibus on AI): Article 50(2) in the application date for systems placed on the market before 2 August 2026, and Article 70(8) in extending national authorities' guidance expressly to small mid-cap companies. The relation is symmetric, so it is recorded here rather than in depends_on, which is directional: neither provision is gated by the other. The relation cannot be expressed through the instrument itself, because instruments are strings in this schema rather than entries, and an amending regulation imposes no duty to decompose."
+    }
+  ],
+  "review_date": "2027-08-02",
+  "notes": "Article 70 is split across bearers in this register on the convention applied to Article 50: paragraphs (1) to (3) bind the Member State and are recorded here; paragraph (4), on cybersecurity of the authorities, and paragraph (8), on guidance to SMEs and small mid-caps, bind the designated authorities; paragraph (9) designates the European Data Protection Supervisor for Union institutions. Those are not yet entered. The fifth gate criterion is the only CONDITIONAL GO in this entry, and it is also the only criterion that cannot be answered from the entry's own contents: adequacy of resources is a fact about the bearer, and the register records the duty to hold them without recording whether any bearer does. Article 70(3) is therefore the unusual case where capacity to comply is itself the obligation, with an annual assessment and a biennial report attached, and the limitation survives it. The assurance activities state what each confirms, because two of the three are the Commission receiving an account the Member State produced; they evidence that something was submitted, not that the thing submitted is so. review_date is set to the next biennial reporting date."
+}
 }
