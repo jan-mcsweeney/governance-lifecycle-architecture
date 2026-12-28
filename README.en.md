@@ -169,7 +169,12 @@ This gives the engine something to score beyond discrete observations:
 **coverage**. An obligation with a gate criterion but no evidence type is a
 finding of the same shape as Example C — documented and inert.
 
-Three entries are included, chosen because each behaves differently. EU AI Act Article 50(2), a transparency duty binding a specific party. Article 70(1) to (3) of the same instrument, the duty on Member States to designate and resource their competent authorities, where "in force" says nothing about whether anybody has done it. Post-quantum cryptographic migration, the anticipatory case, where the duty crystallises in the future but the harm begins now.
+Three entries are included, chosen because each behaves differently. EU AI Act
+Article 50(2), a transparency duty binding a specific party. Article 70(1) to (3)
+of the same instrument, the duty on Member States to designate and resource their
+competent authorities, where "in force" says nothing about whether anybody has
+done it. Post-quantum cryptographic migration, the anticipatory case, where the
+duty crystallises in the future but the harm begins now.
 
 No statutory or standards text is reproduced anywhere in this repository.
 Entries paraphrase and point to source.
