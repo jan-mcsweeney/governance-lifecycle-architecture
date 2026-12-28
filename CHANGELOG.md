@@ -3,7 +3,7 @@
 All notable changes to this project are recorded here.
 Format follows Keep a Changelog; versioning follows Semantic Versioning.
 
-## [0.1.0] — unreleased - 2026-12-29
+## [0.1.0] — 2026-12-29
 
 ### Added
 - `docs/lifecycle.md`: the lifecycle architecture, standards mapping and an
