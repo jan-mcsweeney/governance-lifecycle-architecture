@@ -1,218 +1,229 @@
-# Governance Lifecycle, Issue-Scoring Engine and Obligation Register
+**[English version](README.en.md)**
 
-**Model 1** — a reference architecture for connecting governance to operations.
+# Cycle de vie de la gouvernance, moteur d'évaluation des constats et registre des obligations
 
----
-
-### Préface
-
-Ce dépôt est principalement publié en langue française. Son ambition est européenne et internationale. Une documentation en anglais accompagne l’architecture afin d’en faciliter l’accès au-delà de l’espace francophone, avant une ouverture progressive à d’autres langues.
-
-Les critères d'évaluation (rubric anchors) sont provisoires. L'observation la plus utile que vous puissiez adresser est la suivante : évaluez vous-même l'un des cinq exemples au regard du tableau des critères, et indiquez où votre jugement aurait différé. Un désaccord motivé vaut mieux qu'un accord.
+**Modèle 1** — une architecture de référence reliant la gouvernance aux
+opérations.
 
 ---
 
-A register of asset inspections. Every record carries the correct inspection
-date. Nothing is missing, nothing contradicts, and an auditor asking *are the
-records complete* would leave satisfied.
+Un registre d'inspections d'actifs. Chaque enregistrement porte la date
+d'inspection exacte. Rien ne manque, rien ne se contredit, et un auditeur
+demandant *les enregistrements sont-ils complets* repartirait satisfait.
 
-The metadata shows that all of them were created in a single batch, eighteen
-months after the inspections, by one author.
+Les métadonnées révèlent qu'ils ont tous été créés en un seul lot, dix-huit mois
+après les inspections, par un auteur unique.
 
-Is anything wrong? And if so, which of the things you would normally measure has
-actually failed? Not completeness — the records are complete. Not the timeline —
-the dates are correct and the sequence is clear. That is the difficulty: this
-issue fails on an axis most assessment tools do not have, and it scores *worse*
-the clearer its chronology becomes.
+Y a-t-il un problème ? Et si oui, lequel des éléments que l'on mesure
+habituellement a réellement failli ? Ni l'exhaustivité — les enregistrements sont
+complets. Ni la chronologie — les dates sont exactes et la séquence est claire.
+C'est là toute la difficulté : ce constat échoue sur un axe dont la plupart des
+outils d'évaluation ne disposent pas, et il est *d'autant plus mal noté* que sa
+chronologie est claire.
 
-This repository is one answer. A governance lifecycle with an explicit
-pre-execution checkpoint, an engine that scores observations across five
-independent dimensions and derives a priority tier from them, and a register that
-decomposes legal duties into the lifecycle stages that must carry them. Worked
-examples and conformance checkers are included, so the mechanism can be run
-rather than only read.
+Ce dépôt propose une réponse. Un cycle de vie de la gouvernance doté d'un point
+de contrôle explicite préalable à l'exécution, un moteur qui évalue les
+observations selon cinq dimensions indépendantes et en dérive un niveau de
+priorité, et un registre qui décompose les obligations juridiques en étapes du
+cycle de vie appelées à les porter. Des exemples traités et des vérificateurs de
+conformité sont inclus, afin que le mécanisme puisse être exécuté et non
+seulement lu.
 
-## Start here
+## Par où commencer
 
-Three ways in, depending on what you came for.
+Trois entrées possibles, selon ce que vous cherchez.
 
-**To see it work — about a minute.** Read
+**Pour le voir fonctionner — environ une minute.** Lisez
 [`examples/B-records-created-after-the-fact.input.json`](examples/B-records-created-after-the-fact.input.json)
-and its expected output. That is the case above. Then run
-`python3 scripts/check_examples.py`, which re-derives every tier from the
-published rules.
+et le résultat attendu. C'est le cas exposé ci-dessus. Exécutez ensuite
+`python3 scripts/check_examples.py`, qui redérive chaque niveau à partir des
+règles publiées.
 
-**To see it decline to find something.** Read
+**Pour le voir refuser de conclure.** Lisez
 [`examples/D-authorised-absence.expected.json`](examples/D-authorised-absence.expected.json).
-Records are missing; a retention schedule authorises their destruction; the
-engine returns Tier 0, no issue. An instrument that cannot return *nothing* is
-not a diagnostic instrument, and this is the case that proves it can.
+Des enregistrements manquent ; un calendrier de conservation en autorise la
+destruction ; le moteur renvoie le niveau 0, aucun constat. Un instrument
+incapable de ne *rien* renvoyer n'est pas un instrument de diagnostic, et c'est
+le cas qui prouve qu'il en est capable.
 
-**To see the law layer.** Read
-[`register/eu-ai-act-50-2.json`](register/eu-ai-act-50-2.json). One provision of
-the EU AI Act, decomposed into what must be true before an action proceeds, what
-discharges the duty, what evidences it, and who confirms it. Note its history:
-the entry was written while the amending regulation was still a political
-agreement, and had to be corrected when it became law.
+**Pour voir la couche juridique.** Lisez
+[`register/eu-ai-act-50-2.json`](register/eu-ai-act-50-2.json). Une disposition
+du règlement européen sur l'IA, décomposée en ce qui doit être établi avant
+qu'une action ne se poursuive, ce qui acquitte l'obligation, ce qui en rapporte
+la preuve, et qui le confirme. Notez son historique : l'entrée a été rédigée
+alors que le règlement modificatif n'était encore qu'un accord politique, et a dû
+être corrigée lorsqu'il est devenu loi.
 
-## What would be most useful from you
+## Ce qui me serait le plus utile de votre part
 
-Not a pull request. One thing, and it takes about ten minutes:
+Non pas une *pull request*. Une seule chose, et elle prend une dizaine de
+minutes :
 
-**Score one of the five examples yourself against the anchor table in
-[`docs/example-suite.md`](docs/example-suite.md), and tell me where you would
-have judged differently.** The anchors are the softest part of this framework —
-they are judgement calls written as a table, and consistency between independent
-scorers cannot be tested by one person. A single "I would have called that
-Moderate, not High, and here is why" is worth more than any amount of agreement.
+**Évaluez vous-même l'un des cinq exemples au regard du tableau des critères
+dans [`docs/example-suite.md`](docs/example-suite.md), et indiquez où votre
+jugement aurait différé.** Les critères d'évaluation (*rubric anchors*) sont la
+partie la plus souple de ce cadre : ce sont des appréciations rédigées sous forme
+de tableau, et la cohérence entre évaluateurs indépendants ne peut être testée
+par une seule personne. Un désaccord motivé vaut mieux qu'un accord.
 
-Open an issue on this repository, or write to the address on the profile.
+Ouvrez une *issue* sur ce dépôt, ou écrivez à l'adresse figurant sur le profil.
 
 ---
 
-## The three layers
+## Les trois couches
 
-| Layer | What it holds | Document |
+| Couche | Ce qu'elle contient | Document |
 |---|---|---|
-| **Lifecycle** | Thirteen stages, an admissibility gate, standards mapping | [`docs/lifecycle.md`](docs/lifecycle.md) |
-| **Obligation register** | Legal duties, decomposed into the stages that carry them | [`docs/obligation-register.md`](docs/obligation-register.md) |
-| **Scoring engine** | Observations in, tier and next action out | [`docs/example-suite.md`](docs/example-suite.md) |
+| **Cycle de vie** | Treize étapes, un filtre d'admissibilité, une correspondance avec les normes | [`docs/lifecycle.md`](docs/lifecycle.md) |
+| **Registre des obligations** | Obligations juridiques, décomposées en étapes qui les portent | [`docs/obligation-register.md`](docs/obligation-register.md) |
+| **Moteur d'évaluation** | Observations en entrée, niveau et action suivante en sortie | [`docs/example-suite.md`](docs/example-suite.md) |
 
-The lifecycle is generic and stays that way. Jurisdiction lives in the register;
-judgement lives in the engine. Each can change without disturbing the others.
+Le cycle de vie est générique et le demeure. La juridiction réside dans le
+registre ; le jugement réside dans le moteur. Chacun peut évoluer sans perturber
+les autres.
 
 ```
-schema/      Input, output and obligation contracts (JSON Schema)
-examples/    Five worked scenarios, input and expected output
-register/    Five obligation entries
-scripts/     Conformance checkers for both
-docs/        The three layers explained
+schema/      Contrats d'entrée, de sortie et d'obligation (JSON Schema)
+examples/    Cinq scénarios traités, entrée et sortie attendue
+register/    Entrées d'obligation
+scripts/     Vérificateurs de conformité pour les deux
+docs/        Les trois couches expliquées
 ```
 
-## The scoring engine
+## Le moteur d'évaluation
 
-An observation enters as structured input — the issue, the evidence and the
-method by which it was found, the chronology, and what the assessment feeds
-into. It leaves scored on five dimensions, with a derived priority tier and a
-next action.
+Une observation entre sous forme d'entrée structurée — le constat, la preuve et
+la méthode par laquelle il a été établi, la chronologie, et ce que l'évaluation
+alimente. Elle ressort évaluée sur cinq dimensions, assortie d'un niveau de
+priorité dérivé et d'une action suivante.
 
-| Dimension | Question it answers |
+| Dimension | Question à laquelle elle répond |
 |---|---|
-| Evidence Strength | How directly, and how well corroborated? |
-| Chronology Clarity | Is the sequence established? |
-| Governance Relevance | Does it bear on transparency, assurance, accountability? |
-| Operational Impact | What does it do to auditability and assurance posture? |
-| Actionability | Is there an owner, a lever and a forum? |
+| Force probante | Quelle immédiateté, et quelle corroboration ? |
+| Clarté chronologique | La séquence est-elle établie ? |
+| Pertinence au regard de la gouvernance | Touche-t-elle à la transparence, à l'assurance, à la responsabilité ? |
+| Incidence opérationnelle | Quel effet sur l'auditabilité et sur la posture d'assurance ? |
+| Capacité d'action | Existe-t-il un responsable, un levier et une instance ? |
 
-Tiers are **derived** from the scores, not assigned. Governance Relevance is
-the primary axis, and what decides the tier beneath it depends on where
-relevance sits:
+Les niveaux sont **dérivés** des notes, et non attribués. La pertinence au regard
+de la gouvernance est l'axe principal, et ce qui détermine le niveau en dessous
+d'elle dépend de l'endroit où se situe cette pertinence :
 
-- **Relevance low** — Tier 3, however strong the evidence.
-- **Relevance moderate** — the evidentiary floor decides. Thin evidence or thin
-  chronology holds the issue at Tier 3; past the floor it is Tier 2.
-- **Relevance high** — Actionability decides. Tier 1 with a lever, Tier 2
-  without. The evidentiary floor does not apply.
+- **Pertinence faible** — niveau 3, quelle que soit la force de la preuve.
+- **Pertinence modérée** — le seuil probatoire décide. Une preuve ténue ou une
+  chronologie ténue maintient le constat au niveau 3 ; au-delà du seuil, il passe
+  au niveau 2.
+- **Pertinence élevée** — la capacité d'action décide. Niveau 1 avec un levier,
+  niveau 2 sans. Le seuil probatoire ne s'applique pas.
 
-| Tier | What it means | When it is reached |
+| Niveau | Ce qu'il signifie | Quand il est atteint |
 |---|---|---|
-| **Tier 0 — no issue** | Explained away | An authorising instrument accounts for the observation. Tested first, so a properly accounted-for observation can never be escalated by strong scores |
-| **Tier 1 — priority** | Act now | Governance Relevance **high** and Actionability **moderate or above** |
-| **Tier 2 — contextual / supporting** | Record as context | Relevance **high** with no lever to pull; or relevance **moderate** and past the evidentiary floor |
-| **Tier 3 — monitor** | Hold and revisit on trigger | Relevance **low**, however strong the evidence; or relevance **moderate** with evidence or chronology too thin to act on |
+| **Niveau 0 — aucun constat** | Expliqué | Un instrument d'autorisation rend compte de l'observation. Testé en premier, de sorte qu'une observation dûment justifiée ne peut jamais être relevée par des notes élevées |
+| **Niveau 1 — prioritaire** | Agir maintenant | Pertinence **élevée** et capacité d'action **modérée ou supérieure** |
+| **Niveau 2 — contextuel / à l'appui** | Consigner comme contexte | Pertinence **élevée** sans levier à actionner ; ou pertinence **modérée** au-delà du seuil probatoire |
+| **Niveau 3 — à surveiller** | Conserver et réexaminer sur déclencheur | Pertinence **faible**, quelle que soit la force de la preuve ; ou pertinence **modérée** avec une preuve ou une chronologie trop ténue pour agir |
 
-Compound scores (`Low–Moderate`, `Moderate–High`) resolve **down** to their
-lower anchor for tier derivation: a straddling score never promotes an issue
-on its own.
+Les notes composées (`Faible–Modérée`, `Modérée–Élevée`) se résolvent **vers le
+bas**, à leur ancrage inférieur, pour la dérivation du niveau : une note à cheval
+ne promeut jamais un constat à elle seule.
 
-### The design choice that matters
+### Le choix de conception qui compte
 
-Actionability is scored **independently**, and strong evidence alone never
-reaches Tier 1. An issue that cannot be acted on is not a priority, however well
-documented. This is deliberate: it is what stops a triage engine from ranking
-grievance above remedy. It also lets the engine return a finding most tools
-cannot express — *fully documented, entirely inert* (Example C).
+La capacité d'action est évaluée **indépendamment**, et une preuve solide à elle
+seule n'atteint jamais le niveau 1. Un constat sur lequel on ne peut pas agir
+n'est pas une priorité, si bien documenté soit-il. C'est délibéré : c'est ce qui
+empêche un moteur de triage de faire primer le grief sur le remède. Cela permet
+aussi au moteur de rendre un constat que la plupart des outils ne savent pas
+exprimer — *entièrement documenté, totalement inerte* (exemple C).
 
-**Where the evidentiary floor lifts.** Thin evidence holds an issue at Tier 3
-only while relevance is below high. At high relevance the issue proceeds on its
-relevance, and the evidentiary weakness is recorded against it rather than
-suppressing it: something that matters and cannot yet be proved is a thing to
-pursue, not a thing to shelve. An instrument that files away whatever it cannot
-yet document will file away exactly the issues worth finding. Actionability is
-then what stands between relevance and Tier 1 — the test moves from *can this
-be proved* to *can anything be done*.
+**Là où le seuil probatoire se lève.** Une preuve ténue ne maintient un constat
+au niveau 3 que tant que la pertinence demeure inférieure à élevée. À pertinence
+élevée, le constat progresse sur sa pertinence, et la faiblesse probatoire est
+consignée à son encontre plutôt qu'elle ne l'étouffe : ce qui importe et ne peut
+pas encore être prouvé est une chose à poursuivre, non une chose à classer. Un
+instrument qui classe sans suite tout ce qu'il ne peut pas encore documenter
+classera précisément les constats qui méritaient d'être trouvés. La capacité
+d'action est alors ce qui se tient entre la pertinence et le niveau 1 — le test
+passe de *cela peut-il être prouvé* à *peut-on y faire quelque chose*.
 
-This gives the engine something to score beyond discrete observations:
-**coverage**. An obligation with a gate criterion but no evidence type is a
-finding of the same shape as Example C — documented and inert.
+Tout aussi délibéré : le moteur peut ne rendre **aucun constat**. L'exemple D est
+une absence d'enregistrements qu'un calendrier de conservation autorise, et il
+obtient le niveau 0. Un outil qui trouve toujours quelque chose n'est pas un
+instrument de diagnostic.
 
-Equally deliberate: the engine can return **no finding at all**. Example D is an
-absence of records that a retention schedule authorises, and it scores Tier 0. A
-tool that always finds something is not a diagnostic instrument.
+**L'incidence opérationnelle est consignée, non dérivée.** Le niveau dérive de
+quatre des cinq dimensions. L'incidence opérationnelle est évaluée, rapportée et
+comparée entre constats ; elle ne déplace pas le niveau. La faire varier seule,
+pour toutes les combinaisons des quatre autres, ne change jamais le résultat. La
+question de savoir si elle devrait peser sur le niveau reste ouverte, et elle est
+consignée comme limite dans l'architecture de développement. Y répondre
+modifierait les exemples traités publiés ; il n'y est donc pas répondu ici.
 
-**Operational Impact is recorded, not derived from.** The tier derives from four
-of the five dimensions. Operational Impact is scored, reported and compared
-between issues; it does not move the tier. Varying it alone across every
-combination of the other four never changes the outcome. Whether it ought to
-bear on the tier is open, and recorded as a limitation in the development
-architecture. Answering it would change the published worked examples, so it is
-not answered here.
+## Le registre des obligations
 
-## The obligation register
+Les lois particulières n'ont pas leur place à l'intérieur d'un cycle de vie — les
+nommer daterait le modèle d'une juridiction et d'un moment. Elles figurent dans
+un registre, où chaque disposition se décompose en étapes appelées à la porter :
 
-Specific laws do not belong inside a lifecycle — naming them would date the
-model to one jurisdiction and one moment. They sit in a register instead, where
-each provision decomposes into the stages that must carry it:
-
-| Column | Lifecycle stage |
+| Colonne | Étape du cycle de vie |
 |---|---|
-| Gate criteria | Admissibility Gate — what must be true before the action proceeds |
-| Controls | Controls — what discharges the duty |
-| Evidence types | Evidence — what shows the control operated |
-| Assurance activities | Assurance — who independently confirms it |
+| Critères d'admissibilité | Filtre d'admissibilité — ce qui doit être établi avant que l'action ne se poursuive |
+| Contrôles | Contrôles — ce qui acquitte l'obligation |
+| Types de preuve | Preuve — ce qui montre que le contrôle a fonctionné |
+| Activités d'assurance | Assurance — qui le confirme de manière indépendante |
 
-This gives the engine something to score beyond discrete observations:
-**coverage**. An obligation with a gate criterion but no evidence type is a
-finding of the same shape as Example C — documented and inert.
+Cela donne au moteur quelque chose à évaluer au-delà des observations isolées :
+la **couverture**. Une obligation assortie d'un critère d'admissibilité mais
+d'aucun type de preuve est un constat de la même forme que l'exemple C —
+documenté et inerte.
 
-One illustrative entry is included: post-quantum cryptographic migration — an anticipatory case, where the duty crystallises in the future but the harm begins now.
+Deux entrées sont incluses, choisies parce que chacune se comporte différemment.
+Article 50(2) du règlement européen sur l'IA — une obligation de transparence
+liant une partie déterminée, décomposée en étapes qui la portent. Migration
+cryptographique post-quantique — le cas anticipatif, où l'obligation se
+cristallise dans l'avenir mais où le dommage commence dès maintenant.
 
-No statutory or standards text is reproduced anywhere in this repository.
-Entries paraphrase and point to source.
+Aucun texte législatif ou normatif n'est reproduit dans ce dépôt. Les entrées
+paraphrasent et renvoient à la source.
 
-## Running the checks
+## Exécuter les vérifications
 
 ```bash
-python3 scripts/check_examples.py     # schema conformance + tier derivation
-python3 scripts/check_register.py     # structure + coverage findings
+python3 scripts/check_examples.py     # conformité au schéma + dérivation du niveau
+python3 scripts/check_register.py     # structure + constats de couverture
 ```
 
-No dependencies. The first re-derives each tier from the published rules: if a
-tier cannot be reproduced, either the rules or the example is wrong, which is
-what a worked example is for. The second reports where an obligation is recorded
-but not carried, evidenced or assured — and currently reports three findings,
-because two entries honestly declare an unknown.
+Aucune dépendance. Le premier redérive chaque niveau à partir des règles
+publiées : si un niveau ne peut pas être reproduit, ce sont soit les règles soit
+l'exemple qui sont erronés, et c'est précisément à cela que sert un exemple
+traité. Le second signale les cas où une obligation est consignée mais non
+portée, non prouvée ou non assurée, y compris les entrées qui déclarent un
+inconnu.
 
-## Status, and what is provisional
+## État d'avancement, et ce qui demeure provisoire
 
-**v0.1.0.** The lifecycle, the tier rules and the schema contracts are stable.
+**v0.1.0.** Le cycle de vie, les règles de niveau et les contrats de schéma sont
+stables.
 
-**The rubric anchors are provisional.** The Low / Moderate / High definitions in
-[`docs/example-suite.md`](docs/example-suite.md) are judgement calls written as a
-table, and they have not been tested for consistency between independent
-scorers — which cannot be done alone. They may change before v1.0 — see *What would be most useful from you*, above.
+**Les critères d'évaluation sont provisoires.** Les définitions Faible / Modérée
+/ Élevée figurant dans [`docs/example-suite.md`](docs/example-suite.md) sont des
+appréciations rédigées sous forme de tableau, et leur cohérence entre évaluateurs
+indépendants n'a pas été testée — ce qui ne peut être fait seul. Elles pourront
+changer avant la v1.0 — voir *Ce qui me serait le plus utile de votre part*,
+ci-dessus.
 
-Adding examples? Vary the **failure mode**, not the labels. Two scenarios with
-different names but the same underlying shape exercise the same branch of the
-rubric twice. The five here fail on five different dimensions: conflict,
-retrofit, inertia, authorised absence, unverifiability. Published examples are
-fictional and stay that way.
+Vous ajoutez des exemples ? Faites varier le **mode de défaillance**, non les
+étiquettes. Deux scénarios portant des noms différents mais de même forme
+sous-jacente sollicitent deux fois la même branche du barème. Les cinq exemples
+présents échouent sur cinq dimensions différentes : conflit, reconstitution a
+posteriori, inertie, absence autorisée, invérifiabilité. Les exemples publiés
+sont fictifs et le demeurent.
 
 ## Licence
 
-| Component | Licence |
+| Composant | Licence |
 |---|---|
-| Code — schema, scripts | Apache License 2.0 (`LICENSE`) |
-| Documentation — framework, rubric, examples, register | CC BY 4.0 (`LICENSE-DOCS.md`) |
+| Code — schéma, scripts | Apache License 2.0 (`LICENSE`) |
+| Documentation — cadre, barème, exemples, registre | CC BY 4.0 (`LICENSE-DOCS.md`) |
 
-Both require attribution downstream. See `NOTICE`.
+Les deux imposent l'attribution en aval. Voir `NOTICE`.
