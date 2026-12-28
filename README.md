@@ -177,11 +177,14 @@ la **couverture**. Une obligation assortie d'un critère d'admissibilité mais
 d'aucun type de preuve est un constat de la même forme que l'exemple C —
 documenté et inerte.
 
-Deux entrées sont incluses, choisies parce que chacune se comporte différemment.
-Article 50(2) du règlement européen sur l'IA — une obligation de transparence
-liant une partie déterminée, décomposée en étapes qui la portent. Migration
-cryptographique post-quantique — le cas anticipatif, où l'obligation se
-cristallise dans l'avenir mais où le dommage commence dès maintenant.
+Trois entrées sont incluses, choisies parce que chacune se comporte
+différemment. Article 50(2) du règlement européen sur l'IA, une obligation de
+transparence liant une partie déterminée. Article 70, paragraphes 1 à 3, du même
+règlement, l'obligation faite aux États membres de désigner et de doter leurs
+autorités compétentes, où la mention « en vigueur » ne renseigne en rien sur son
+exécution. Migration cryptographique post-quantique, le cas anticipatif, où
+l'obligation se cristallise dans l'avenir mais où le dommage commence dès
+maintenant.
 
 Aucun texte législatif ou normatif n'est reproduit dans ce dépôt. Les entrées
 paraphrasent et renvoient à la source.
