@@ -20,16 +20,31 @@ Format follows Keep a Changelog; versioning follows Semantic Versioning.
   and four outcome tiers, including an authorised-absence control case.
 - Dependency-free conformance checker that re-derives every tier from the
   published rules.
-- Obligation register: a jurisdiction-specific layer decomposing each obligation into gate criteria, controls, evidence types and assurance activities, with its own schema and coverage checker.
+- Obligation register: a jurisdiction-specific layer decomposing each obligation into gate criteria, controls, evidence       types and assurance activities, with its own schema and coverage checker.
 - Register support for standing, conditional and anticipatory obligations, including dependencies and coverage findings.
-- One illustrative worked register entry for post-quantum cryptographic migration, demonstrating how the architecture represents an emerging obligation whose governance consequences arise before the obligation fully crystallises.
+- One illustrative worked register entry for post-quantum cryptographic migration, demonstrating how the architecture         represents an emerging obligation whose governance consequences arise before the obligation fully crystallises.
 - Added Preface: French-language context on the repository’s international scope and evaluation criteria.
 - Refined and repositoned Preface.
 - Political agreements and enacted regulations are separate - added FR lang. section
+- `register/eu-ai-act-50-2.json`: EU AI Act Article 50(2), the marking obligation on providers of systems generating          synthetic content, carrying its own correction history and a contingent condition resolved on publication of the amending   regulation.
+- `register/eu-ai-act-70-1-3.json`: EU AI Act Article 70(1) to (3), the duty on Member States to designate notifying and      market surveillance authorities, nominate a single point of contact, publish contact routes and resource those              authorities adequately. Four gate criteria carry NO-GO; the resourcing criterion is conditional because adequacy is a       fact about the bearer that the register cannot hold.
+- `related_to`: a symmetric relation field recorded on both AI Act entries, linking provisions amended by the same            instrument. Distinguished from `depends_on`, which is directional. Not yet in the documented schema.
+- `README.en.md`: English edition of the documentation.
 
 ### Changed
 - Register support extended to distinguish enacted, transitional and contingent obligations.
 - Standards mapping refined to record legal status and distinguish voluntary from legally recognised standards.
+- `README.md` is now the French edition; the English documentation moved to `README.en.md`, each linked from the first line   of the other.
+- Worked example E rescored: governance relevance from Moderate to High, priority tier from 3 to 1. Fatigue-management        training is a safety-critical control under a primary duty, so the evidentiary floor does not apply and thin evidence is    recorded against the finding rather than suppressing it. Next action and rationale rewritten accordingly.
+- Entry counts removed from the directory listing, and the reported findings figure removed from Running the checks, so       neither restates a number that changes when the register does.
+- `README.md` is now the French edition; the English documentation moved to `README.en.md`, each linked from the first line   of the other.
+- Worked example E rescored: governance relevance from Moderate to High, priority tier from 3 to 1. Fatigue-management        training is a safety-critical control under a primary duty, so the evidentiary floor does not apply and thin evidence is    recorded against the finding rather than suppressing it. Next action and rationale rewritten accordingly.
+- Entry counts removed from the directory listing, and the reported findings figure removed from Running the checks, so       neither restates a number that changes when the register does.
+
+### Fixed
+- Start here linked to `register/eu-ai-act-50-2.json`, which was not in the public register.
+- A coverage paragraph appeared twice, in The design choice that matters and in The obligation register; the first was        removed.
+- The Preface stated that the repository was published principally in French while the documentation was in English.
 
   ### Notes
 - The rubric anchors are published as provisional and may change before v1.0.
