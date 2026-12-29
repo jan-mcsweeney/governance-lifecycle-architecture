@@ -191,7 +191,8 @@ python3 scripts/check_examples.py     # schema conformance + tier derivation
 python3 scripts/check_register.py     # structure + coverage findings
 ```
 
-No dependencies. The first re-derives each tier from the published rules: if a
+No dependencies. On Windows, use py in place of python3.
+The first re-derives each tier from the published rules: if a
 tier cannot be reproduced, either the rules or the example is wrong, which is
 what a worked example is for. The second reports where an obligation is recorded
 but not carried, evidenced or assured, including entries that declare an unknown.
