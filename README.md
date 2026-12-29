@@ -199,9 +199,9 @@ paraphrasent et renvoient à la source.
 ```bash
 python3 scripts/check_examples.py     # conformité au schéma + dérivation du niveau
 python3 scripts/check_register.py     # structure + constats de couverture
-```
+``` 
 
-Aucune dépendance. Le premier redérive chaque niveau à partir des règles
+Aucune dépendance. Sous Windows, utiliser py à la place de python3. Le premier redérive chaque niveau à partir des règles
 publiées : si un niveau ne peut pas être reproduit, ce sont soit les règles soit
 l'exemple qui sont erronés, et c'est précisément à cela que sert un exemple
 traité. Le second signale les cas où une obligation est consignée mais non
