@@ -176,6 +176,11 @@ competent authorities, where "in force" says nothing about whether anybody has
 done it. Post-quantum cryptographic migration, the anticipatory case, where the
 duty crystallises in the future but the harm begins now.
 
+An Italian-language presentation of the Italian jurisdiction layer — Law
+132/2025, its implementing decrees, the corresponding register entry, and two
+worked assessments of one obligation with opposite outcomes — is in
+[`docs/italia.md`](docs/italia.md).
+
 No statutory or standards text is reproduced anywhere in this repository.
 Entries paraphrase and point to source.
 
