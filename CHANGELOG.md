@@ -32,6 +32,7 @@ Format follows Keep a Changelog; versioning follows Semantic Versioning.
 - `README.en.md`: English edition of the documentation.
 - `docs/italia.md`: Italian-language presentation of the Italian jurisdiction layer — Law 132/2025, its implementing          decrees, the Article 70 register entry, and two worked assessments of one obligation with opposite outcomes. Published      illustrations rather than conformance examples, which remain fictional.
 - `related_to` in `schema/obligation-entry.schema.json`, with the requirement that a symmetric relation be mirrored on the    entry it names.
+- Windows guidance in Running the checks: `py` in place of `python3`, in both README editions. The published commands were    Unix-only and failed on the platform most readers use.
 
 ### Changed
 - Register support extended to distinguish enacted, transitional and contingent obligations.
