@@ -196,7 +196,7 @@ def coverage(entry, known_ids=frozenset()):
                 findings.append(("STALE", f"review date {review} has passed"))
         except ValueError:
             findings.append(("STALE", f"review date {review!r} is not a valid date"))
-    elif entry.get("status") in ("transitional", "pending", "proposed"):
+    elif entry.get("status") in ("transitional", "pending", "proposed", "adopted, not in force"):
         findings.append(("STALE", f"status is '{entry.get('status')}' with no review date set"))
 
     return findings
