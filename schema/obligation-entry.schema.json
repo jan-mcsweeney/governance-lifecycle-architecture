@@ -173,10 +173,11 @@
         "pending",
         "proposed",
         "advisory",
-        "superseded"
+        "superseded",
+        "adopted, not in force"
       ],
       "default": "in force",
-      "description": "Transitional covers deferred or phased application; the register must be able to hold an obligation that is law but not yet biting. 'Advisory' covers standards and guidance that carry no statutory force but function as a procurement condition or an expected baseline — a register that can only hold statute will miss most of what actually binds an organisation."
+      "description": "Transitional covers deferred or phased application; the register must be able to hold an obligation that is law but not yet biting. 'Advisory' covers standards and guidance that carry no statutory force but function as a procurement condition or an expected baseline — a register that can only hold statute will miss most of what actually binds an organisation. 'Adopted, not in force' covers an instrument that exists as an adopted text and binds nobody: the enum was derived from EU regulations, where adoption and entry into force are days apart and automatic, but under a multilateral treaty they are separate events and the gap can be permanent. Unlike 'pending' or 'proposed', which await adoption, this awaits ratification by parties other than the bearer."
     },
     "summary": {
       "type": "string",
