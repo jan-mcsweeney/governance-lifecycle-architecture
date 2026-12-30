@@ -185,6 +185,8 @@ in Italian, on Law 132/2025 and the Article 70 entry; and
 [`docs/turquie.md`](docs/turquie.md), in French, on a treaty obligation not yet
 in force and a State that has not signed it.
 
+A proposed execution layer sits in a separate repository: [governance-lifecycle-api](https://github.com/jan-mcsweeney/governance-lifecycle-api) — proposed architecture, not implemented.
+
 No statutory or standards text is reproduced anywhere in this repository.
 Entries paraphrase and point to source.
 
