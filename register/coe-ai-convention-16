@@ -1,0 +1,108 @@
+{
+  "id": "coe-ai-convention-16",
+  "instrument": "Council of Europe Framework Convention on Artificial Intelligence and Human Rights, Democracy and the Rule of Law (CETS No. 225)",
+  "provision": "Article 16",
+  "jurisdiction": "International; open to Council of Europe member States, to non-member States that took part in its drafting, and to the European Union; binds only those that ratify",
+  "bearer": "Party",
+  "status": "adopted, not in force",
+  "summary": "Each Party must adopt or maintain measures to identify, assess, prevent and mitigate risks to human rights, democracy and the rule of law arising from activities within the lifecycle of artificial intelligence systems, having regard to actual and potential impacts. Those measures must be graduated and differentiated according to context, intended use, severity and probability of impact, must take the perspectives of relevant stakeholders into account, must apply across the lifecycle, and must include monitoring, documentation and, where appropriate, testing before a system is made available. Each Party must also ensure that adverse impacts are addressed, and must assess the need for a moratorium, a ban or other measures in respect of uses it considers incompatible with human rights, democracy or the rule of law.",
+  "decomposition": {
+    "gate_criteria": [
+      {
+        "criterion": "Has the Party adopted or maintained measures to identify, assess, prevent and mitigate risks to human rights, democracy and the rule of law arising across the lifecycle of AI systems?",
+        "failure_outcome": "NO-GO"
+      },
+      {
+        "criterion": "Do those measures apply across the whole lifecycle, including testing before a system is made available, rather than only after deployment?",
+        "failure_outcome": "NO-GO"
+      },
+      {
+        "criterion": "Have the perspectives of relevant stakeholders been taken into account in designing the measures, including those affected who are not operators?",
+        "failure_outcome": "NO-GO"
+      },
+      {
+        "criterion": "Do the measures provide for assessing whether a moratorium, a ban or other measures are required for uses incompatible with human rights, democracy or the rule of law?",
+        "failure_outcome": "NO-GO"
+      },
+      {
+        "criterion": "Are the measures graduated and differentiated according to context, intended use, severity and probability of impact, rather than applied uniformly?",
+        "failure_outcome": "CONDITIONAL GO"
+      }
+    ],
+    "controls": [
+      {
+        "control": "A national instrument establishing the risk and impact management framework, identifying the body responsible for operating it and the activities it reaches.",
+        "type": "design"
+      },
+      {
+        "control": "A classification scheme that sorts AI activities by context, intended use, severity and probability of impact, so that the measures applied are graduated rather than uniform.",
+        "type": "design"
+      },
+      {
+        "control": "A legal power to impose a moratorium, a prohibition or other restriction, and a defined process for deciding whether a use requires one.",
+        "type": "design"
+      },
+      {
+        "control": "A requirement to assess risks and impacts before a system is made available, with a defined trigger for when the assessment is owed.",
+        "type": "procedural"
+      },
+      {
+        "control": "A structured mechanism for taking the perspectives of relevant stakeholders into account, reaching those affected by AI systems and not only those who operate them.",
+        "type": "procedural"
+      },
+      {
+        "control": "Monitoring across the lifecycle after a system is made available, with results feeding back into reassessment.",
+        "type": "procedural"
+      },
+      {
+        "control": "Documentation of what was identified, how it was assessed, what was decided and what was done, sufficient for a third party to follow the reasoning.",
+        "type": "procedural"
+      }
+    ],
+    "evidence_types": [
+      {
+        "record": "The national instrument establishing the framework, with its publication reference.",
+        "generated_at": "design",
+        "retention": "life of the framework"
+      },
+      {
+        "record": "The published classification scheme and the criteria by which activities are graduated.",
+        "generated_at": "design",
+        "retention": "life of the framework, with superseded versions retained"
+      },
+      {
+        "record": "Completed pre-deployment assessments, each dated, with the decision reached and the reasoning for it.",
+        "generated_at": "execution",
+        "retention": "life of the system assessed"
+      },
+      {
+        "record": "Decisions on whether a moratorium, prohibition or other restriction is required, including decisions that none is required and the reasons for them.",
+        "generated_at": "execution",
+        "retention": "permanent"
+      },
+      {
+        "record": "Records of stakeholder consultation: who was consulted, what was said, and what changed in consequence.",
+        "generated_at": "periodic",
+        "retention": "life of the framework"
+      },
+      {
+        "record": "Monitoring outputs from after a system is made available, and the reassessments they triggered.",
+        "generated_at": "periodic",
+        "retention": "life of the system, minimum one monitoring cycle"
+      }
+    ],
+    "assurance_activities": [
+      "Examination by the Conference of the Parties under the Convention's follow-up mechanism; confirms what a Party reports about its framework, not that the framework operates. The Conference is not yet constituted, because the Convention is not in force.",
+      "Review by the Party's supreme audit institution of the governance and operation of the national framework; the only activity here that would examine the framework rather than receive an account of it. Not mandated by the Convention.",
+      "Scrutiny by the Party's national human rights institution, whose mandate covers the interests the Convention protects; confirms the framework against human rights outcomes rather than against its own procedures. Not mandated by the Convention.",
+      "Reporting by stakeholders consulted under the framework on whether the consultation was substantive; confirms the operation of one control, by the people positioned to know. Not mandated, and dependent on those stakeholders being identifiable."
+    ]
+  },
+  "contingent_on": {
+    "condition": "Entry into force under Article 30(3): five ratifications, acceptances or approvals, including at least three Council of Europe member States",
+    "expected_by": null,
+    "resolved": false
+  },
+  "review_date": "2027-06-30",
+  "notes": "This entry required a status value the register did not have. The enum was derived from EU regulations, where adoption and entry into force are days apart and automatic; in treaty law they are separate events and the gap can be permanent. The Convention was adopted by the Committee of Ministers in May 2024, opened for signature at Vilnius on 5 September 2024, had twenty-one signatures by September 2026 and one Party, the European Union, which ratified in May 2026. It is not in force. 'Pending' and 'proposed' both describe something awaiting adoption; this is adopted and awaiting ratification by States other than the bearer. Hence 'adopted, not in force'. Three fields cannot be completed, and for the same reason. applies_from has no value, because the date falls three months after a fifth ratification that has not occurred. contingent_on.expected_by has no value, because no state has undertaken to ratify by any date. And the first assurance activity names a body that does not exist. The schema assumes throughout that the bearer's own conduct determines when a duty bites; under a multilateral treaty it does not. The assurance block is the entry's hardest finding: every activity in it is either not yet constituted or not mandated. The Conference of the Parties is the Convention's own mechanism and awaits the same condition as the duty. The audit institution, the human rights institution and the consulted stakeholders could each examine the framework, and none is obliged to. This obligation is therefore UNASSURED structurally rather than by omission. Article 16 requires that adverse impacts be addressed, which rests on Chapter IV: Article 14 on remedies and Article 15 on procedural safeguards. That is a genuine dependency and is not recorded in depends_on, because neither provision is yet an entry and the reference would dangle. Sourcing caveat: the summary paraphrases a retrieved summary of Article 16 rather than the adopted text itself. It must be checked against CETS No. 225 before this entry is relied upon."
+}
