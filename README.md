@@ -193,7 +193,9 @@ Deux pages juridictionnelles accompagnent le registre :
 [`docs/italia.md`](docs/italia.md), en italien, sur la loi-cadre 132/2025 et
 l'entrée relative à l'article 70 ; et [`docs/turquie.md`](docs/turquie.md), sur
 une obligation conventionnelle qui n'est pas encore entrée en vigueur et sur un
-État qui ne l'a pas signée.
+État qui ne l'a pas signée. 
+
+Une couche d'exécution est proposée dans un dépôt distinct : [governance-lifecycle-api](https://github.com/jan-mcsweeney/governance-lifecycle-api) — architecture proposée, non implémentée.
 
 Aucun texte législatif ou normatif n'est reproduit dans ce dépôt. Les entrées
 paraphrasent et renvoient à la source.
