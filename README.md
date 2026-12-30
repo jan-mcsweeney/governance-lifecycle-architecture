@@ -187,10 +187,11 @@ gestion des risques inscrit dans un instrument adopté qui ne lie personne.
 Migration cryptographique post-quantique, le cas anticipatif, où l'obligation se
 cristallise dans l'avenir mais où le dommage commence dès maintenant.
 
-Une présentation en langue italienne du niveau juridictionnel italien — la
-loi-cadre 132/2025, ses décrets d'application, l'entrée de registre
-correspondante et deux évaluations d'une même obligation aux issues opposées —
-figure dans [`docs/italia.md`](docs/italia.md).
+Deux pages juridictionnelles accompagnent le registre :
+[`docs/italia.md`](docs/italia.md), en italien, sur la loi-cadre 132/2025 et
+l'entrée relative à l'article 70 ; et [`docs/turquie.md`](docs/turquie.md), sur
+une obligation conventionnelle qui n'est pas encore entrée en vigueur et sur un
+État qui ne l'a pas signée.
 
 Aucun texte législatif ou normatif n'est reproduit dans ce dépôt. Les entrées
 paraphrasent et renvoient à la source.
