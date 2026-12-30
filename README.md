@@ -1,6 +1,8 @@
 **[English version](README.en.md)**
 
-# Cycle de vie de la gouvernance, moteur d'évaluation des constats et registre des obligations
+# Cadre des obligations vérifiables
+
+Cycle de vie de la gouvernance, moteur d'évaluation des constats et registre des obligations.
 
 **Modèle 1** — une architecture de référence reliant la gouvernance aux
 opérations.
