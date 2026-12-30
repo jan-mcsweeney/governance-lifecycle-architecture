@@ -178,10 +178,10 @@ management duty in an instrument that has been adopted and binds nobody.
 Post-quantum cryptographic migration, the anticipatory case, where the duty
 crystallises in the future but the harm begins now.
 
-An Italian-language presentation of the Italian jurisdiction layer — Law
-132/2025, its implementing decrees, the corresponding register entry, and two
-worked assessments of one obligation with opposite outcomes — is in
-[`docs/italia.md`](docs/italia.md).
+Two jurisdiction pages accompany the register: [`docs/italia.md`](docs/italia.md),
+in Italian, on Law 132/2025 and the Article 70 entry; and
+[`docs/turquie.md`](docs/turquie.md), in French, on a treaty obligation not yet
+in force and a State that has not signed it.
 
 No statutory or standards text is reproduced anywhere in this repository.
 Entries paraphrase and point to source.
