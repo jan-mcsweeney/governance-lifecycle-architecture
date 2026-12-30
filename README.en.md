@@ -1,6 +1,8 @@
 **[Version française](README.md)**
 
-# Governance Lifecycle, Issue-Scoring Engine and Obligation Register
+# Verifiable Obligations Framework
+
+Governance Lifecycle, Issue-Scoring Engine and Obligation Register.
 
 **Model 1** — a reference architecture for connecting governance to operations.
 
