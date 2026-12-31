@@ -3,6 +3,19 @@
 All notable changes to this project are recorded here.
 Format follows Keep a Changelog; versioning follows Semantic Versioning.
 
+## [0.2.0] — 2026-12-31
+
+### Added
+- `register/coe-ai-convention-16.json`: Article 16 of the Council of Europe Framework Convention on Artificial Intelligence (CETS 225), the risk and impact  management framework. Five gate criteria, four carrying NO-GO. The entry records an obligation that binds nobody yet: the Convention is adopted and not in force, and the State assessed against it has not signed.
+- `adopted, not in force` added to the `status` enumeration in `schema/obligation-entry.schema.json`. The enum was derived from EU regulations, where adoption and entry into force are days apart and automatic; under a multilateral treaty they are separate events and the gap can be permanent.
+- `docs/turquie.md`: French-language presentation of the Convention entry and of Türkiye assessed against it, with a closing note on retention demonstrated past any schedule.
+- A paragraph in both README editions naming the two jurisdiction pages, and a line naming the separate execution-layer repository.
+
+### Changed
+- The project is named: Cadre des obligations vérifiables / Verifiable Obligations Framework. Both README editions carry the name as their title, with the previous heading retained beneath it as the descriptor.
+- `scripts/check_register.py`: the review-date requirement extended to entries carrying the new status value, which would otherwise have returned no finding.
+- A register file without a `.json` extension renamed, so every entry in the directory is reached by the checker.
+
 ## [0.1.0] — 2026-12-29
 
 ### Added
@@ -22,7 +35,7 @@ Format follows Keep a Changelog; versioning follows Semantic Versioning.
   published rules.
 - Obligation register: a jurisdiction-specific layer decomposing each obligation into gate criteria, controls, evidence       types and assurance activities, with its own schema and coverage checker.
 - Register support for standing, conditional and anticipatory obligations, including dependencies and coverage findings.
-- One illustrative worked register entry for post-quantum cryptographic migration, demonstrating how the architecture         represents an emerging obligation whose governance consequences arise before the obligation fully crystallises.
+- One illustrative worked register entry for post-quantum cryptographic migration, demonstrating how the architecture         represents an emerging         obligation whose governance consequences arise before the obligation fully crystallises.
 - Added Preface: French-language context on the repository’s international scope and evaluation criteria.
 - Refined and repositioned Preface.
 - Political agreements and enacted regulations are separate - added FR lang. section
