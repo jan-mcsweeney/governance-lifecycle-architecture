@@ -1,0 +1,115 @@
+{
+  "id": "fr-cpc-1480-1",
+  "instrument": "Code de procédure civile, livre IV (L'arbitrage), as amended by décret n° 2026-741 du 6 août 2026",
+  "provision": "Article 1480-1",
+  "jurisdiction": "France — arbitration seated in France. Reach into international arbitration seated in France depends on the renvoi in Article 1506, itself amended by the same decree; see notes.",
+  "bearer": "the arbitral tribunal",
+  "applies_from": "2027-01-01",
+  "status": "in force",
+  "summary": "An award may be made on paper or in digital form. Where it is made in digital form, the tribunal must see that the award's integrity is secured and that it is preserved, so that what is later produced for recognition or enforcement can be shown to be the award that was made. The duty is not discharged by creating the file: it runs for as long as the award may be relied on.",
+  "decomposition": {
+    "gate_criteria": [
+      {
+        "criterion": "Before the award is signed in digital form, has the form of the award been settled — paper or digital — and recorded, rather than left to the drafting tool?",
+        "failure_outcome": "NO-GO"
+      },
+      {
+        "criterion": "Is there a named means by which the award's integrity can be verified by someone who did not make it, at a date after it was made?",
+        "failure_outcome": "NO-GO"
+      },
+      {
+        "criterion": "Is a preservation arrangement in place that survives the dissolution of the tribunal, the closure of the institution's file and the retirement of the signing certificate?",
+        "failure_outcome": "NO-GO"
+      },
+      {
+        "criterion": "Where the award may be enforced in a state that requires a paper original, has that been considered before the digital form was chosen?",
+        "failure_outcome": "CONDITIONAL GO"
+      }
+    ],
+    "controls": [
+      {
+        "control": "Qualified electronic signature applied by each arbitrator, as Article 1480-2 requires for a digital award",
+        "type": "technical"
+      },
+      {
+        "control": "Cryptographic integrity seal over the award as issued, recorded independently of the file itself so that the seal does not travel only with the document it protects",
+        "type": "technical"
+      },
+      {
+        "control": "Preservation arrangement with a named custodian and a defined term, entered before the award is rendered",
+        "type": "contractual"
+      },
+      {
+        "control": "Signature and seal renewal before algorithm or certificate retirement, so that verifiability does not lapse while the award remains enforceable",
+        "type": "procedural"
+      },
+      {
+        "control": "Format chosen for long-term readability rather than for the convenience of the drafting tool",
+        "type": "design"
+      },
+      {
+        "control": "Procedure for issuing a verifiable copy to a party or a court years after the award, without the tribunal",
+        "type": "procedural"
+      }
+    ],
+    "evidence_types": [
+      {
+        "record": "The signed award, with each arbitrator's qualified signature and the validation data needed to verify it later",
+        "generated_at": "execution",
+        "retention": "for as long as the award may be relied on; in practice set by the longest enforcement horizon, not by a file-closure schedule"
+      },
+      {
+        "record": "Signature validation report produced at the time of signing, fixing the state of the certificates then",
+        "generated_at": "execution",
+        "retention": "with the award"
+      },
+      {
+        "record": "Record of the form decision — paper or digital — with the reasons and who took it",
+        "generated_at": "design",
+        "retention": "with the award"
+      },
+      {
+        "record": "Preservation custody record, naming the custodian and the term",
+        "generated_at": "execution",
+        "retention": "with the award"
+      },
+      {
+        "record": "Renewal log showing each re-sealing or re-signing and the algorithm in use at each point",
+        "generated_at": "periodic",
+        "retention": "with the award"
+      }
+    ],
+    "assurance_activities": [
+      "Verification of a sample of digital awards by a party who did not make or hold them, at a date materially later than issue",
+      "Confirmation that the preservation arrangement is live and that the named custodian still exists",
+      "Review of the renewal log against the current status of the algorithms and certificates relied on",
+      "Test production of a verifiable copy without recourse to the tribunal or the original signing environment"
+    ]
+  },
+  "related_standards": [
+    "Regulation (EU) No 910/2014 (eIDAS)",
+    "NF Z42-013",
+    "ISO 14641",
+    "ISO/IEC 27001"
+  ],
+  "source": "Décret n° 2026-741 du 6 août 2026 portant diverses mesures de clarification et modernisation de la procédure arbitrale, JORF n° 183 du 7 août 2026, texte n° 11; circulaire de présentation du 7 août 2026; consolidated text of the Code de procédure civile on Légifrance.",
+  "review_date": "2027-03-01",
+  "duty_character": "standing",
+  "reentry_triggers": [
+    "Retirement or compromise of the signature algorithm or hash function relied on",
+    "Expiry or revocation of an arbitrator's signing certificate",
+    "Change of custodian, archival platform or storage format",
+    "A request for recognition or enforcement in a state not previously considered",
+    "Arrival of a cryptographically relevant quantum computer, or a credible revision of the estimate"
+  ],
+  "latent_exposure": {
+    "harm_begins": "on capability arrival",
+    "assets_at_risk": "The demonstrable integrity, and so the enforceability, of awards signed with classical algorithms and held without a renewal arrangement. An award is produced for enforcement years after it is made; if the signature can no longer be verified, or can be forged, the defect appears at the moment the award is needed and cannot be cured then.",
+    "confidentiality_horizon_years": 30,
+    "migration_duration_years": 5,
+    "capability_horizon_years": 12,
+    "mitigation_must_start_by": "2034-01-01",
+    "basis": "The horizon is an integrity horizon, not a confidentiality one: it is the period over which the award must remain verifiable, taken from the outer range of enforcement under the New York Convention rather than from a retention schedule. The capability figure follows ASD's end-2030 date for RSA and elliptic-curve cryptography and the published quantum-readiness timelines, and is an assumption to be tested, not a forecast. The field is named confidentiality_horizon_years and is being used for integrity, which is itself a finding."
+  },
+  "notes": "Commencement. Article 22 of the decree does not give the decree one commencement. Articles 1478 to 1480-2, and the recognition and enforcement provisions, apply to awards rendered after 1 January 2027. Articles 1448, 1504 and 1506(1°) apply where the arbitration agreement was concluded after that date. Articles 1452 to 1454, 1456 to 1457, 1462-1, 1468-1 and 1506(3°) apply where the tribunal was constituted after it. One proceeding can therefore be governed by the old text for some provisions and the new text for others. This entry's applies_from records only the third of those triggers, the one governing the provision inscribed. The difficulty is recorded as a candidate limitation rather than concealed in the field: applies_from holds one date and status one value, and neither can express an instrument applying to a single matter in several states keyed to several triggering facts.\n\nTo verify. The article's operative wording is taken from the decree as published and from the circulaire; the consolidated wording should be read on Légifrance before this entry is relied on. Whether Article 1480-1 reaches international arbitration seated in France turns on Article 1506(4°), also amended here, and has not been confirmed.\n\nThe révélation duty is untouched. The decree does not amend the arbitrator's duty to disclose circumstances affecting independence or impartiality; Articles 1456 and 1457 are amended only to substitute 'le centre d'arbitrage ou une autre personne chargée par les parties d'organiser l'arbitrage'. An entry on that duty would be an entry on unamended law."
+}
