@@ -3,6 +3,15 @@
 All notable changes to this project are recorded here.
 Format follows Keep a Changelog; versioning follows Semantic Versioning.
 
+## [0.2.1] — 2027-01-02
+
+### Added
+- `register/fr-cpc-1480-1.json`: Article 1480-1 of the Code de procédure civile as amended by décret n° 2026-741 du 6 août 2026, the form of the arbitral award and the safeguards attaching to digital form. Four gate criteria, three carrying NO-GO. A standing duty: integrity must be demonstrable for as long as the award may be relied on, which is the outer reach of enforcement rather than a retention period.
+- `docs/france-arbitrage.md`: French-language presentation of the entry and of the reform of Book IV, recording that article 22 of the decree gives one instrument three commencements — keyed to the conclusion of the arbitration agreement, the constitution of the tribunal, and the rendering of the award — so that one proceeding may be governed by the old text for some provisions and the new text for others.
+
+### Fixed
+- `coe-ai-convention-16.json` was committed to the repository root rather than to `register/`, where 0.2.0 records it. The link from `docs/turquie.md` therefore did not resolve, and the entry sat outside the directory `scripts/check_register.py` reads, so it was neither reachable from the page nor validated. Moved into `register/`.
+
 ## [0.2.0] — 2026-12-31
 
 ### Added
