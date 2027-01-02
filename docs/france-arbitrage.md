@@ -161,6 +161,24 @@ est identifié, et en France personne n'a été désigné pour l'exécuter. Deux
 instruments, deux matières, une même forme de défaut — l'obligation existe et
 l'organe qui devrait en répondre n'est pas là.
 
+## Ce que le parchemin n'exige de personne
+
+Les *Olim*, premiers registres du Parlement de Paris, s'ouvrent en 1254 et
+sont conservés aux Archives nationales sous les cotes X¹A 1 à 4. Ce qui y fut
+inscrit se lit encore. Le parchemin n'a pas été retenu pour sa durabilité ni
+préféré à autre chose : il n'y avait rien d'autre.
+
+À compter du 1er janvier 2027, la sentence peut être établie sous forme
+numérique et revêtue d'une signature électronique qualifiée. Elle devra
+pouvoir être produite, et son intégrité établie, aussi longtemps qu'elle peut
+être exécutée.
+
+La différence n'est pas de durée, elle est d'exigence. Le parchemin peut
+brûler — ceux-ci ont échappé à l'incendie de 1618 — mais il ne se périme pas
+faute d'entretien. La sentence numérique demande qu'à intervalles quelqu'un
+renouvelle ce qui la prouve, et le décret, qui impose l'intégrité et la
+conservation, ne désigne personne.
+
 ## Sources
 
 Aucun texte législatif ou réglementaire n'est reproduit dans ce dépôt. Les
@@ -179,3 +197,5 @@ officiel et de la circulaire de présentation, et non du texte consolidé.
 - Règlement (UE) 2024/1689, article 70
 - Convention-cadre du Conseil de l'Europe sur l'intelligence artificielle et les
   droits de l'homme, la démocratie et l'État de droit, STCE n° 225, article 16
+  - Archives nationales, série X¹A 1 à 4, registres dits *Olim* (1254-1319),
+  Parlement de Paris
